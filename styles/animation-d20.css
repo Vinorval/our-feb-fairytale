@@ -1,0 +1,36 @@
+.d20-container {
+    width: 140px;
+    margin: 0 auto;
+  }
+
+.d20-container svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Каскад: оборот по часовой -> бесконечное парение */
+  animation:
+    d20-spin 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards,
+    float 3s ease-in-out 2.4s infinite;
+}
+
+@keyframes d20-spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-15px) rotate(5deg); }
+}
+
+.d20-number {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: d20-number-in 0.8s ease-out 1.5s forwards;
+}
+
+@keyframes d20-number-in {
+  0%   { opacity: 0; transform: scale(0.6); }
+  100% { opacity: 1; transform: scale(1); }
+}
