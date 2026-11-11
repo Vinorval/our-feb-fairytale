@@ -1,0 +1,55 @@
+.wedding-text { 
+    margin-top: 24px; 
+    text-align: center; 
+    color: #E4DAB0; 
+    font-family: Georgia, serif; 
+}
+
+.line { 
+    opacity: 0; 
+    white-space: nowrap; 
+    margin: 14px 0 10px 0; 
+}
+
+  .line-1 { 
+    font-size: 1.25em; 
+    animation: fade-in 1s ease 2.5s forwards; 
+}
+
+.line-2 { 
+    font-size: 1.05em; 
+    animation: fade-in 1s ease 3.8s forwards; 
+}
+
+.line-3 {
+    font-family: 'Caveat', cursive;
+    font-size: 2em;
+    letter-spacing: 1.5px;
+    color: #E8DCC0;
+    opacity: 0;
+    position: relative;
+    animation: fade-in 0.8s ease 5.2s forwards;
+}
+
+.ornament {
+    display: block;
+    width: 160px;
+    margin: 6px auto 10px;
+    color: #E8DCC0;
+    overflow: visible;
+}
+
+.ornament-path {
+    stroke-dasharray: 120;
+    stroke-dashoffset: 120;
+    animation: draw 1.4s ease-in-out 4.9s forwards;
+}
+
+@keyframes draw {
+    to { stroke-dashoffset: 0; }
+}
+
+@keyframes fade-in {
+    0%   { opacity: 0; transform: scale(0.7); }
+    100% { opacity: 1; transform: scale(1); }
+}
