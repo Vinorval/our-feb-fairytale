@@ -1,0 +1,12 @@
+.intro {
+          height: 100vh;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          background: linear-gradient(rgba(44, 70, 96, 0.7), rgba(44, 70, 96, 0.7)), url('../images/intro-beg.png');
+          background-size: cover;
+          background-position: center;
+          text-align: center;
+          position: relative;
+      }

@@ -12,20 +12,19 @@
 }
 
   .line-1 { 
-    font-size: 1.25em; 
+    font-size: 1.45em; 
     animation: fade-in 1s ease 2.5s forwards; 
 }
 
 .line-2 { 
-    font-size: 1.05em; 
+    font-size: 1.15em; 
     animation: fade-in 1s ease 3.8s forwards; 
 }
 
 .line-3 {
     font-family: 'Caveat', cursive;
-    font-size: 2em;
+    font-size: 2.4em;
     letter-spacing: 1.5px;
-    color: #E8DCC0;
     opacity: 0;
     position: relative;
     animation: fade-in 0.8s ease 5.2s forwards;
