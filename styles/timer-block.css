@@ -1,0 +1,51 @@
+.timer-block {
+    margin: 50px auto;
+    display: grid;
+    gap: 24px;
+}
+
+.timer-row {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.ice-card {
+  width: 150px;
+  text-align: center;
+  padding-top: 28px;
+  padding-bottom: 28px;
+  background: #2A4F72;
+
+  /* Бледная рамка — как иней на краю стекла */
+  border: 1.5px solid rgba(228, 234, 192, 0.35);
+
+  /* Inset даёт «глубину» (как у грани кубика), внешняя тень отделяет от фона */
+  box-shadow:
+    inset 0 0 22px rgba(228, 234, 192, 0.1),
+    0 3px 10px rgba(0, 0, 0, 0.35);
+
+  animation: breathe 14s infinite ease-in-out;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.005); }
+}
+
+.ice-number {
+  font-size: 2.4em;
+  color: #E4DAB0;
+  font-family: serif;
+  letter-spacing: 2px;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.ice-label {
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #3D8B6D;
+  font-family: serif;
+}

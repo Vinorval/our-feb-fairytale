@@ -1,6 +1,7 @@
 @import url(./styles/intro-block.css);
 @import url(./styles/animation-d20.css);
 @import url(./styles/wedding-text-animation.css);
+@import url(./styles/timer-block.css);
 
 * {
     margin: 0;
