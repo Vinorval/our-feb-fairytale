@@ -3,6 +3,7 @@
 @import url(./styles/wedding-text-animation.css);
 @import url(./styles/timer-block.css);
 @import url(./styles/pleace-block.css);
+@import url(./styles/time-line.css);
 
 * {
     margin: 0;

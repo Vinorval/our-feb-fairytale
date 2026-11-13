@@ -1,0 +1,53 @@
+.time-line-block {
+  background: #55585A;
+  padding: 75px 0;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #E4DAB0;
+  border: 1px solid rgba(228, 234, 192, 0.12);
+}
+
+.schedule-block h2 {
+  font-size: 2em;
+  letter-spacing: 5px;
+  margin-bottom: 32px;
+}
+
+.schedule-item {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(228, 234, 192, 0.12);
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.s-time {
+  font-size: 1.35em;
+  font-weight: 700;
+  min-width: 100px;
+  text-align: left;
+}
+
+.s-text {
+  font-size: 0.95em;
+  line-height: 1.35;
+  color: #A9B4A6;
+  text-align: left;
+}
+
+@media (max-width: 480px) {
+  .schedule-item {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+  .s-time {
+    min-width: auto;
+  }
+}
