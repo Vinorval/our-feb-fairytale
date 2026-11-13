@@ -1,7 +1,7 @@
 .timer-block {
-    margin: 50px auto;
+    padding: 75px 0;
     display: grid;
-    gap: 24px;
+    gap: 50px;
 }
 
 .timer-row {
