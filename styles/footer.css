@@ -1,0 +1,26 @@
+.site-footer {
+  background: #5E4038;
+  padding: 40px 24px;
+  text-align: center;
+  color: #E4DAB0;
+  font-family: Georgia, "Times New Roman", serif;
+  border-top: 1px solid rgba(228, 234, 192, 0.12);
+}
+
+.footer-inner p {
+  font-size: 0.95em;
+  line-height: 1.6;
+  margin: 14px 0 8px 0;
+}
+
+.footer-meta {
+  font-size: 0.8em;
+  font-style: italic;
+  color: #A9B4A6; /* приглушённый, не такой яркий */
+  margin-top: 0;
+}
+
+@media (max-width: 480px) {
+  .site-footer { padding: 30px 20px; }
+  .footer-inner p { font-size: 0.85em; }
+}
