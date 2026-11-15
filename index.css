@@ -31,5 +31,15 @@ h1, h2, h3 {
 
 .form {
     background-color: #235b46;
-  padding: 75px 0;
+    padding: 75px 0;
+}
+
+.form-footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 70px;
+    height: 70px;
+    background: #2C4660;
+    pointer-events: none;
 }
