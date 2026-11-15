@@ -1,0 +1,99 @@
+.rules-block {
+    background-color: #235b46;
+    padding: 75px 0;  
+}
+
+.rules-frame {
+  background-color: #235b46;
+  border: 2px solid #235b46;
+  padding: 14px;
+  margin: 48px auto;
+  max-width: 900px;
+  border: 2px solid #235b46;
+  padding: 40px;
+  position: relative;
+  background: #235b46;
+  box-shadow:
+    inset 0 0 22px rgba(228, 234, 192, 0.1),
+    0 3px 10px rgba(0, 0, 0, 0.35);
+}
+
+.rules-frame::before {
+          content: '';
+          position: absolute;
+          top: 7px;
+          left: 7px;
+          right: 7px;
+          bottom: 7px;
+          border: 2px solid #E4DAB0;
+          pointer-events: none;
+      }
+
+.rules-inner {
+  color: #E4DAB0;
+  text-align: center;
+}
+
+.rules-inner h2 {
+  font-size: 1.8em;
+  font-weight: 400;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  margin: 0 0 44px;
+}
+
+.note {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(228, 218, 176, 0.15);
+}
+
+.note:last-child { border-bottom: none; }
+
+.note-head {
+  font-size: 1.05em;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.note-text {
+  font-size: 0.9em;
+  line-height: 1.55;
+  color: #A9B4A6;
+  margin: 0;
+}
+
+.note-note {
+  font-style: italic;
+  font-size: 0.85em;
+  color: #A9B4A6;
+  margin: 10px 0 0;
+}
+
+.palette {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid rgba(228, 218, 176, 0.4);
+}
+
+.swatch-light { border-color: rgba(0, 0, 0, 0.2); }
+
+.note-accent .note-head,
+.note-accent .note-text { color: #E4DAB0; }
+
+@media (max-width: 480px) {
+  .rules-inner { padding: 36px 20px; }
+  .rules-inner h2 { font-size: 1.3em; letter-spacing: 4px; }
+  .note-head { font-size: 0.95em; letter-spacing: 1.5px; }
+}
+

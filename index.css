@@ -4,6 +4,7 @@
 @import url(./styles/timer-block.css);
 @import url(./styles/pleace-block.css);
 @import url(./styles/time-line.css);
+@import url(./styles/rules-block.css);
 @import url(./styles/footer.css);
 
 * {
@@ -26,4 +27,9 @@ h1, h2, h3 {
     letter-spacing: 3px;
     font-weight: 400;
     text-align: center;
+}
+
+.form {
+    background-color: #235b46;
+  padding: 75px 0;
 }
