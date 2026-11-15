@@ -92,6 +92,7 @@
 .note-accent .note-text { color: #E4DAB0; }
 
 @media (max-width: 480px) {
+    .rules-frame { padding: 40px 20px; }
   .rules-inner { padding: 36px 20px; }
   .rules-inner h2 { font-size: 1.3em; letter-spacing: 4px; }
   .note-head { font-size: 0.95em; letter-spacing: 1.5px; }

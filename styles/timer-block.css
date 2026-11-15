@@ -10,6 +10,15 @@
   justify-content: center;
 }
 
+@media screen and (max-width: 600px) {
+    .timer-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+        gap: 20px;
+    }
+}
+
 .ice-card {
   width: 150px;
   text-align: center;
@@ -25,6 +34,12 @@
     inset 0 0 22px rgba(228, 234, 192, 0.1),
     0 3px 10px rgba(0, 0, 0, 0.35);
 
+}
+
+@media screen and (max-width: 600px) {
+    .ice-card {
+        width: 135px;
+    }
 }
 
 .ice-number {

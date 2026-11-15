@@ -46,8 +46,12 @@
     flex-direction: column;
     gap: 12px;
     text-align: center;
+    max-width: 96%;
   }
   .s-time {
     min-width: auto;
+  }
+  .s-text {
+    text-align: center;
   }
 }

@@ -21,6 +21,12 @@
     max-width: 1000px;
 }
 
+@media screen and (max-width: 600px) {
+    .venue-cards-block {
+        flex-direction: column;
+    }
+}
+
 .ice-card_t {
   flex: 1 1 230px;
   padding: 24px;
@@ -32,6 +38,13 @@
   padding: 40px 40px 30px 40px;
     position: relative;
     width: 100%;
+}
+
+@media screen and (max-width: 600px) {
+    .ice-card_t {
+        width: 95%;
+        margin: auto;
+    }
 }
 
 .ice-card_t::before {

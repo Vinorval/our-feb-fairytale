@@ -2,12 +2,12 @@
     margin-top: 24px; 
     text-align: center; 
     color: #E4DAB0; 
-    font-family: Georgia, serif; 
+    font-family: Georgia, serif;
+    max-width: 85%;
 }
 
 .line { 
-    opacity: 0; 
-    white-space: nowrap; 
+    opacity: 0;
     margin: 14px 0 10px 0; 
 }
 

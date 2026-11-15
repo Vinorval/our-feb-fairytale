@@ -7,6 +7,7 @@
           background: linear-gradient(rgba(44, 70, 96, 0.7), rgba(44, 70, 96, 0.7)), url('../images/intro-beg.png');
           background-size: cover;
           background-position: center;
+          background-repeat: no-repeat;
           text-align: center;
           position: relative;
       }
