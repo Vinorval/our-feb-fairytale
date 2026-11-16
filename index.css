@@ -30,8 +30,10 @@ h1, h2, h3 {
 }
 
 .form {
-    background-color: #235b46;
     padding: 75px 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
 }
 
 .form-footer {

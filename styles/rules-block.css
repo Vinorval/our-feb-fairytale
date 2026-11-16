@@ -1,31 +1,25 @@
 .rules-block {
-    background-color: #235b46;
     padding: 75px 0;  
 }
 
 .rules-frame {
-  background-color: #235b46;
-  border: 2px solid #235b46;
-  padding: 14px;
-  margin: 48px auto;
-  max-width: 900px;
-  border: 2px solid #235b46;
-  padding: 40px;
-  position: relative;
-  background: #235b46;
-  box-shadow:
-    inset 0 0 22px rgba(228, 234, 192, 0.1),
-    0 3px 10px rgba(0, 0, 0, 0.35);
+    margin: 48px auto;
+    max-width: 900px;
+    border: 3px solid #2C4660;
+    padding: 50px;
+    position: relative;
+    background: #2C4660;
+    box-shadow: inset 0 0 44px rgba(228, 234, 192, 0.1), 0 3px 22px rgba(0, 0, 0, 0.35);
 }
 
 .rules-frame::before {
           content: '';
           position: absolute;
-          top: 7px;
-          left: 7px;
-          right: 7px;
-          bottom: 7px;
-          border: 2px solid #E4DAB0;
+          top: 10px;
+          left: 10px;
+          right: 10px;
+          bottom: 10px;
+          border: 3px solid #E4DAB0;
           pointer-events: none;
       }
 
