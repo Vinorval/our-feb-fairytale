@@ -6,6 +6,12 @@
     max-width: 85%;
 }
 
+@media screen and (max-width: 699) {
+    .wedding-text {
+        max-width: 92%;
+    }
+}
+
 .line { 
     opacity: 0;
     margin: 14px 0 10px 0; 

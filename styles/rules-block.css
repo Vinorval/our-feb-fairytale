@@ -2,6 +2,12 @@
     padding: 75px 0;  
 }
 
+@media (max-width: 480px) {
+  .rules-block {
+    padding: 30px 0;
+  }
+}
+
 .rules-frame {
     margin: 48px auto;
     max-width: 900px;
@@ -74,8 +80,8 @@
 }
 
 .swatch {
-  width: 24px;
-  height: 24px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   border: 1px solid rgba(228, 218, 176, 0.4);
 }
@@ -86,9 +92,12 @@
 .note-accent .note-text { color: #E4DAB0; }
 
 @media (max-width: 480px) {
-    .rules-frame { padding: 40px 20px; }
-  .rules-inner { padding: 36px 20px; }
+    .rules-frame { padding: 15px 20px; }
+  .rules-inner { padding: 30px 20px; }
   .rules-inner h2 { font-size: 1.3em; letter-spacing: 4px; }
   .note-head { font-size: 0.95em; letter-spacing: 1.5px; }
+  .rules-block-title {
+    margin-bottom: 10px;
+  }
 }
 

@@ -46,7 +46,7 @@
     flex-direction: column;
     gap: 12px;
     text-align: center;
-    max-width: 96%;
+    max-width: 94%;
   }
   .s-time {
     min-width: auto;

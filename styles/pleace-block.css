@@ -25,6 +25,11 @@
     .venue-cards-block {
         flex-direction: column;
     }
+
+    .pleace-title {
+      max-width: 95%;
+      letter-spacing: 2px;
+    }
 }
 
 .ice-card_t {
@@ -44,6 +49,7 @@
     .ice-card_t {
         width: 95%;
         margin: auto;
+        padding: 30px;
     }
 }
 
@@ -66,7 +72,6 @@
 }
 
 .v-text {
-  letter-spacing: 1px;
   margin-bottom: 6px;
   font-weight: 700;
 }
