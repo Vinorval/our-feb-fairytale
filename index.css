@@ -36,6 +36,17 @@ h1, h2, h3 {
     justify-content: center;
 }
 
+.form-ower {
+    width: 60%;
+    margin: auto;
+}
+
+@media screen and (max-width: 700px) {
+    .form-ower {
+        width: 90%;
+    }
+}
+
 .form-footer {
     position: absolute;
     left: 0;
@@ -44,4 +55,11 @@ h1, h2, h3 {
     height: 70px;
     background: #2C4660;
     pointer-events: none;
+}
+
+@media screen and (max-width: 700px) {
+    .form-footer {
+        bottom: 75px;
+        height: 80px;
+    }
 }
