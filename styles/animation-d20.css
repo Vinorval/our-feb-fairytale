@@ -9,8 +9,8 @@
   height: auto;
   /* Каскад: оборот по часовой -> бесконечное парение */
   animation:
-    d20-spin 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards,
-    float 3s ease-in-out 2.4s infinite;
+    d20-spin 1.6s,
+    float 3s 2.4s infinite;
 }
 
 @keyframes d20-spin {
@@ -19,8 +19,15 @@
 }
 
 @keyframes float {
-  0%, 100% { transform: translateY(0) rotate(0deg); }
-  50%      { transform: translateY(-15px) rotate(5deg); }
+  0%  {
+    transform: translateY(0) rotate(0deg);
+    animation-timing-function: cubic-bezier(0.25, 0.6, 0.35, 1); /* взлёт: быстрый старт, плавное торможение */
+  }
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+    animation-timing-function: cubic-bezier(0.65, 0, 0.75, 0.4); /* падение: медленно завис и сорвался вниз */
+  }
+  100% { transform: translateY(0) rotate(0deg); }
 }
 
 .d20-number {
