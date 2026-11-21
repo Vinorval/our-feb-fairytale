@@ -36,6 +36,12 @@
     animation: fade-in 0.8s ease 5.2s forwards;
 }
 
+@media screen and (max-width: 699) {
+    .line-3 {
+        font-size: 2em;
+    }
+}
+
 .ornament {
     display: block;
     width: 160px;
