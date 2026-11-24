@@ -6,7 +6,7 @@
     max-width: 85%;
 }
 
-@media screen and (max-width: 699) {
+@media screen and (max-width: 699px) {
     .wedding-text {
         max-width: 92%;
     }
@@ -36,7 +36,7 @@
     animation: fade-in 0.8s ease 5.2s forwards;
 }
 
-@media screen and (max-width: 699) {
+@media screen and (max-width: 699px) {
     .line-3 {
         font-size: 2em;
     }
